@@ -1,14 +1,14 @@
 # Dylan Cornett
 
-I'm an IT specialist (25B) in the Army National Guard looking for an entry-level IT support role.
+I'm an IT specialist (25B) in the Army National Guard. Here are two support problems I worked through in the lab.
 
 ## [Active Directory lab · A soldier changes platoons](https://github.com/KnewportDev/active-directory-platoon-transfer)
 
-At a fictional Army post, Alex moved from 1st to 2nd Platoon. I moved the account in Active Directory and tried the old folder again. **It still opened.**
+Alex transferred from 1st to 2nd Platoon at Fort Ridgeline, a fictional Army post. The account was in the right place in Active Directory. **The old folder still opened.**
 
-I changed the security groups and checked again with two regular accounts. Alex could read the new folder, couldn't write to it and lost access to the old one. Jo stayed in 1st Platoon and could still open it.
+Changing the security groups fixed it. Alex lost access to the old files and got read-only access to the new ones. I checked with Jo's account too. Jo stayed in 1st Platoon and could still read those files. Both regular accounts could open only their own platoon's shared inbox over IMAP.
 
-[Access results](https://github.com/KnewportDev/active-directory-platoon-transfer/blob/main/results.md) · [Exchange delegation and Outlook checks](https://github.com/KnewportDev/active-directory-platoon-transfer/blob/main/exchange.md)
+[Access results](https://github.com/KnewportDev/active-directory-platoon-transfer/blob/main/results.md) · [Exchange and Outlook guide](https://github.com/KnewportDev/active-directory-platoon-transfer/blob/main/exchange.md)
 
 ## [Help desk lab · A phone kept locking an account](https://github.com/KnewportDev/KnewportDev/blob/main/phone-lockout.md)
 
